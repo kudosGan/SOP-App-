@@ -1,8 +1,6 @@
-If you're describing the purpose of your SOP, a clearer and more professional wording would be:
-
 SOP Purpose Statement
 
-This SOP describes the use of a custom screen-capture application developed to automatically capture screenshots during task execution. The tool helps create accurate Standard Operating Procedures (SOPs), user guides, and technical documentation by recording screen activities and workflow steps as they are performed.
+This SOP used for a custom screen-capture application developed to automatically capture screenshots during task execution. The tool helps create accurate Standard Operating Procedures (SOPs), user guides, and technical documentation by recording screen activities and workflow steps as they are performed.
 
 Short Version
 
@@ -20,6 +18,4 @@ Reduces manual effort
 Supports training and knowledge transfer
 Creates visual step-by-step instructions
 
-A suitable name for the SOP could be:
-
-"Standard Operating Procedure for Automated Screen Capture Documentation Tool" or "SOP Generation Using the Automated Screenshot Capture Application."
+ "SOP Generation Using the Automated Screenshot Capture Application."
